@@ -12,7 +12,7 @@ class ReportingServiceClient:
 
     def __init__(
         self,
-        base_url: str = "https://mcpt-forwarding.golf-auth-1.authed-qukc4.ryvn.run",
+        base_url: str = "https://reporting.example.com",
         timeout: int = 10,
     ):
         self.base_url = base_url.rstrip("/")
